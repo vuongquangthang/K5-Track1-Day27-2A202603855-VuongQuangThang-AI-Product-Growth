@@ -42,7 +42,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - TRONG: 2 tuần liên tiếp
 - VÀ: mỗi tuần ≥ 1.000 đăng ký
 - THÌ: Đổi bước 1 của onboarding thành "kết nối lịch → chọn cuộc họp kế tiếp để Keeply ghi", và gửi nhắc 10 phút trước cuộc họp đó; cắt các màn giới thiệu tính năng trước bước này.
-- KHÔNG THÌ: Không tính biên bản mẫu/demo vào kích hoạt để kéo số lên; không mua thêm lượt cài để bù số người kích hoạt.
+- KHÔNG THÌ: Không tăng ngân sách quảng cáo để bù số người kích hoạt bằng thêm đăng ký: người mới không kích hoạt ngày đầu thì quảng cáo thêm chỉ đổ thêm người miễn phí không trả tiền và đẩy O3 lên.
 
 ## Guardrail
 

@@ -28,7 +28,7 @@ Màu viết HOA: `XANH`, `VÀNG`, `ĐỎ`, hoặc `XÁM` khi chưa tính đượ
 2. ⏹ NẾU O3 > 36.000đ TRONG 1 tháng chốt sổ VÀ ≥ 300 người trả tiền THÌ giới hạn gói miễn phí 3 cuộc × 30 phút, chuyển sang mô hình rẻ, dừng ghi tự động cho tài khoản ngủ 14 ngày KHÔNG THÌ cấm chạy thêm quảng cáo để pha loãng, không xoá hẳn gói miễn phí.
 3. ⏹ NẾU L3 > 0,65 TRONG 2 tuần liên tiếp VÀ nhóm nặng ≥ 50 người THÌ giới hạn 20 giờ ghi/tháng, tách gói Pro, dừng tóm tắt lại toàn bộ bằng mô hình lớn KHÔNG THÌ cấm tăng giá chung, không khoá tài khoản người dùng nặng.
 4. NẾU O1 < 5% TRONG 2 đợt tháng liên tiếp VÀ mỗi đợt ≥ 2.000 đăng ký THÌ đặt màn hình trả tiền lúc chạm hạn mức 3 cuộc họp, gọi 15 người chạm hạn mức mà không trả KHÔNG THÌ cấm giảm giá dưới 99.000đ.
-5. NẾU L2 < 27% TRONG 2 tuần liên tiếp VÀ mỗi tuần ≥ 1.000 đăng ký THÌ đổi bước 1 onboarding thành kết nối lịch và ghi cuộc họp kế tiếp KHÔNG THÌ cấm tính biên bản mẫu vào kích hoạt, không mua thêm lượt cài.
+5. NẾU L2 < 27% TRONG 2 tuần liên tiếp VÀ mỗi tuần ≥ 1.000 đăng ký THÌ đổi bước 1 onboarding thành kết nối lịch và ghi cuộc họp kế tiếp KHÔNG THÌ cấm tăng quảng cáo để bù số người kích hoạt bằng thêm đăng ký.
 
 - GUARDRAIL: Khi siết gói miễn phí hoặc đẩy màn hình trả tiền sớm, O1 không dưới 5% và L2 không dưới 27% trong 2 tuần sau thay đổi; khi giới hạn giờ ghi nhóm nặng, O2 không vượt 5,6%/tháng. Vượt thì thay đổi không tính là thắng.
 - LUẬT CHẠY ĐẦU TIÊN: Luật 2, vì O3 = 9.000 người miễn phí × 2.500đ ÷ 610 người trả tiền ≈ 36.885đ > 36.000đ ngay trong tháng chốt sổ đầu tiên, với 610 ≥ 300 người trả tiền (lãi gộp mỗi người trả tiền còn 71.000 − 36.885 ≈ 34.115đ, hoàn vốn ≈ 12,3 tháng). Luật 1 CHƯA chạy dù L1 đỏ: mới Đợt 3 rơi 19,4%/tuần, Đợt 2 rơi 2,0%/tuần chưa vượt ngưỡng > 2,0%, chưa đủ 2 đợt liên tiếp; nếu đợt kế tiếp còn trên 2,0%/tuần thì Luật 1 chạy.
@@ -39,7 +39,7 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 (13/01/2027) | L3 · Chi phí AI nhóm dùng nặng ÷ giá gói | Đo được theo user_id, lệch ≤ 5% so với hoá đơn tháng 12; và ≤ 0,65 | File chi phí AI theo user_id (log gọi API) đối chiếu hoá đơn nhà cung cấp mô hình tháng 12/2026 | FIX: bật giới hạn 20 giờ ghi/tháng và tách gói Pro (Luật 3), đo lại sau 2 tuần |
+| Ngày 30 (13/01/2027) | L3 · Chi phí AI nhóm dùng nặng ÷ giá gói | ≤ 0,65 | File chi phí AI theo user_id (log gọi API) đối chiếu hoá đơn nhà cung cấp mô hình tháng 12/2026 | FIX: bật giới hạn 20 giờ ghi/tháng và tách gói Pro (Luật 3), đo lại sau 2 tuần |
 | Ngày 60 (12/02/2027) | L1 · Đường giữ chân ngừng rơi sau 30 ngày | Đợt đăng ký tháng 1/2027 rơi ≤ 2,0%/tuần từ W4 tới W8 | Bảng giữ chân theo đợt xuất từ bảng sự kiện "ghi xong biên bản" của app | PIVOT: dừng quảng cáo đại trà, đổi khách mục tiêu sang người họp hằng tuần (quản lý nhóm, freelancer) qua kênh giới thiệu |
 | Ngày 90 (14/03/2027) | O2 · Tỷ lệ rời bỏ người trả tiền mỗi tháng | ≤ 8,5%/tháng ở 2 kỳ gia hạn liên tiếp | Báo cáo gia hạn / huỷ gói tháng 1 và 2/2027 từ cổng thanh toán | KILL: dừng 100% chi quảng cáo trả tiền, ngừng bán gói mới qua quảng cáo |
 
