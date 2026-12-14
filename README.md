@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Đường giữ chân ngừng rơi sau 30 ngày, đợt mới nhất (Đợt 3, sau chiến dịch quảng cáo lớn) đang rơi 19,4%/tuần từ W4, gần 15 lần mức xanh 1,3%/tuần: ĐỎ.
+- Luật chạy đầu tiên: Luật 2 ⏹, vì chi phí AI của 9.000 người miễn phí chia cho 610 người trả tiền ≈ 36.885đ/người, vượt ngưỡng đỏ 36.000đ ngay tháng đầu, kéo hoàn vốn CAC lên ≈ 12,3 tháng (mục tiêu ≤ 6).
+- Tôi sẽ KHÔNG: chạy thêm quảng cáo để pha loãng chi phí miễn phí bằng thêm người trả tiền, và không xoá hẳn gói miễn phí khi chưa đo tác động lên tỷ lệ dùng thử → trả tiền (đang 5,1%).
